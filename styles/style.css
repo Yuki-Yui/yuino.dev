@@ -195,12 +195,15 @@ header{
     border: solid 0.3rem var(--border-color);
 }
 #icon img:hover, #icon img:active {
-    animation:1s ease infinite rotation1;
-    animation-iteration-count: 2;
+    animation:var(--icon-rotation-time, 1s) ease 2 var(--icon-rotation-direction, rotation1);
 }
 @keyframes rotation1{
     0%{ transform:rotate(0);}
     100%{ transform:rotate(360deg); }
+}
+@keyframes rotation2{
+    0%{ transform:rotate(0);}
+    100%{ transform:rotate(-360deg); }
 }
 
 #main_wrapper{

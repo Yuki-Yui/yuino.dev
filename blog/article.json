@@ -188,7 +188,12 @@
         ],
         "description": "新入生向けに大学用PCをお勧めすることが流行っているみたいなので便乗します。電気通信大学での生活をもとに、私の独断と偏見と思想マシマシですので、参考程度に見てください。",
         "thumbnail": "",
-        "index": {"h2": "ol", "h3": "ul", "fold": false, "add_number": true},
+        "index": {
+            "h2": "ol",
+            "h3": "ul",
+            "fold": false,
+            "add_number": true
+        },
         "tags": [
             "大学",
             "Tips"
@@ -205,10 +210,34 @@
         ],
         "description": "AliExpressで購入した激安商品をレビューします。謎の「組み合わせセール」で買ったものが多いです。",
         "thumbnail": "",
-        "index": {"h2": "ol", "h3": "ul", "fold": false, "add_number": true},
+        "index": {
+            "h2": "ol",
+            "h3": "ul",
+            "fold": false,
+            "add_number": true
+        },
         "tags": [
             "激安",
             "レビュー"
+        ]
+    },
+    {
+        "release": true,
+        "title": "個人サイトをセルフホストしてみた ①サーバー編",
+        "directory": "2025003",
+        "date": "2025-12-25",
+        "release_date": "2025-12-25",
+        "update": [],
+        "description": "「ゆいのページ」の裏側を紹介します。サーバー編とコンテンツ編に分けて書きます。",
+        "thumbnail": "thumbnail.jpg",
+        "index": {
+            "h2": "ol",
+            "h3": "ul",
+            "fold": false
+        },
+        "tags": [
+            "技術",
+            "サーバー"
         ]
     }
 ]

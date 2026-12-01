@@ -265,6 +265,21 @@
         "description": "ブログ追記：<a href='/blog/2025001/'>アリエク激安商品レビュー</a>"
     },
     {
+        "show": true,
+        "date": "2025-12-25",
+        "description": "ブログ公開：<a href='/blog/2025003/'>個人サイトをセルフホストしてみた ①サーバー編</a>"
+    },
+    {
+        "show": true,
+        "date": "2026-10-06",
+        "description": "ブログ追記：<a href='/blog/2025001/'>アリエク激安商品レビュー</a>"
+    },
+    {
+        "show": true,
+        "date": "2026-11-10",
+        "description": "更新：<a href='/others/env/'>自宅環境紹介</a>"
+    },
+    {
         "show": false,
         "date": "",
         "description": ""

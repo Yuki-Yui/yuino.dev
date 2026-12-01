@@ -1,0 +1,602 @@
+[
+  {
+    "url": "/blog/2023-09-11_01/",
+    "domain": "yuino.dev",
+    "title": "ハンディファンを作りました！ - ゆいブログ",
+    "description": "intelのリテールクーラーを改造してハンディファンを作りました。",
+    "image": "https://yuino.dev/blog/2023-09-11_01/images/fun1x1.png",
+    "abs_path": "/blog/2023-09-11_01/index.html",
+    "mypage": true,
+    "auto_update": false
+  },
+  {
+    "url": "/blog/2023-11-19_01/",
+    "domain": "yuino.dev",
+    "title": "ドメインをCloudflareに移管した - ゆいブログ",
+    "description": "Google Domainsが滅びたのでCloudflareに移管しました。結構簡単にできました。",
+    "image": "https://yuino.dev/blog/2023-11-19_01/images/mail_from_cloudflare_1x1.jpg",
+    "abs_path": "/blog/2023-11-19_01/index.html",
+    "mypage": true,
+    "auto_update": false
+  },
+  {
+    "url": "/blog/2023-12-21/",
+    "domain": "yuino.dev",
+    "title": "ジャンク修理をはじめよう ROM焼き編 - ゆいブログ",
+    "description": "ジャンク修理のすすめ。ROMライターでお手軽に修理をはじめよう！",
+    "image": "https://yuino.dev/blog/2023-12-21/images/thumbnail.jpg",
+    "abs_path": "/blog/2023-12-21/index.html",
+    "mypage": true,
+    "auto_update": false
+  },
+  {
+    "url": "/blog/2024001/",
+    "domain": "yuino.dev",
+    "title": "ダイソーの激安ワイヤレスイヤホン長期使用レビュー - ゆいブログ",
+    "description": "ダイソーで買った1000円の完全ワイヤレスイヤホンを長期間使用してみての感想です。",
+    "image": "https://yuino.dev/blog/2024001/images/thumbnail.jpg",
+    "abs_path": "/blog/2024001/index.html",
+    "mypage": true,
+    "auto_update": false
+  },
+  {
+    "url": "/blog/2025003/",
+    "domain": "yuino.dev",
+    "title": "個人サイトをセルフホストしてみた ①サーバー編 - ゆいブログ",
+    "description": "「ゆいのページ」の裏側を紹介します。サーバー編とコンテンツ編に分けて書きます。",
+    "image": "https://yuino.dev/blog/2025003/images/thumbnail.jpg",
+    "abs_path": "/blog/2025003/index.html",
+    "mypage": true,
+    "auto_update": false
+  },
+  {
+    "url": "color/",
+    "domain": "yuino.dev",
+    "title": "色見本 - ゆいのページ",
+    "description": "モニターの色調整などに使える色見本のページです。",
+    "image": "https://yuino.dev/images/thumbnail.png",
+    "abs_path": "/works/color/index.html",
+    "mypage": true,
+    "auto_update": false
+  },
+  {
+    "url": "govissionu/",
+    "domain": "yuino.dev",
+    "title": "ゴヴィッショヌ揃え - ゆいのページ",
+    "description": "ゴヴィッショヌ揃えをつくってみた。",
+    "image": "https://yuino.dev/works/govissionu/thubnail.jpg",
+    "abs_path": "/works/govissionu/index.html",
+    "mypage": true,
+    "auto_update": false
+  },
+  {
+    "url": "https://adventar.org/calendars/10127",
+    "domain": "adventar.org",
+    "title": "UEC Advent Calendar 2024 - Adventar",
+    "description": "# 電通大生による電通大生のためのAdvent Calendar 2024\n## これはなに？\n12/1から12/25のクリスマスまで、毎日電通大生の有志が記事を書いて、カレンダーを電通大に染める企画です。例年、知らぬ間に有志によって動いています。\n\n早々に埋まったので[その2](https://adventar.org/calendars/10198)も作りました。\n\n## 何を書けばいいの？\n技術的なお話はもちろん、真面目なネタやオタクなネタでも何でもいいです。なんなら作り話でもなんでもいいです。後ろにあるリンクから過去のアドベントカレンダーを見れば雰囲気がわかります。\n\n## 誰が書けるの？\n電通大生っぽかったら、誰でもいいです。電通大生っぽかったら、誰でもいいんですよ。\n\n## 参加したいが、ネタがないです\nまずは参加登録してから悩みましょう。あなたの身の回りには、知らぬ間にネタで溢れかえっています。学校のことやバイトのこと、生涯を誓った推しのことやライフハックなど、書けそうって思えるものならなんでもOKです。\n\n\n過去のAdvent Calendar\n[UEC Advent Calendar 2013](https://adventar.org/calendars/113)\n[UEC Advent Calendar 2014](https://adventar.org/calendars/335)\n[UEC Advent Calendar 2015](https://adventar.org/calendars/726)\n[UEC Advent Calendar 2016](https://adventar.org/calendars/1953)\n[UEC Advent Calendar 2017](https://adventar.org/calendars/2376)\n[UEC Advent Calendar 2018](https://adventar.org/calendars/3569)\n[UEC Advent Calendar 2019](https://adventar.org/calendars/4393)\n[UEC Advent Calendar 2020](https://adventar.org/calendars/5070)\n[UEC 2 Advent Calendar 2020](https://adventar.org/calendars/5276)\n[UEC Advent Calendar 2021](https://adventar.org/calendars/6400)\n[UEC 2 Advent Calendar 2021](https://adventar.org/calendars/6598)\n[UEC Advent Calendar 2022](https://adventar.org/calendars/7581)\n[UEC 2 Advent Calendar 2022](https://adventar.org/calendars/7586)\n[UEC Advent Calendar 2023](https://adventar.org/calendars/8698)\n[UEC 2 Advent Calendar 2023](https://adventar.org/calendars/8704)\n\n\n### P.S.\n2025年のUEC Advent Calendarを作ろうとしているそこのあなた\n開発者ツールでheadタグの中を見るとMarkdownが載ってるからコピペしてね",
+    "image": "https://adventar.org/og_image.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://adventar.org/calendars/10198",
+    "domain": "adventar.org",
+    "title": "UEC 2 Advent Calendar 2024 - Adventar",
+    "description": "# 電通大生による電通大生のためのAdvent Calendar 2024 その2\n## これはなに？\n12/1から12/25のクリスマスまで、毎日電通大生の有志が記事を書いて、カレンダーを電通大に染める企画です。例年、知らぬ間に有志によって動いています。\n\nこのAdvent Calendarはその2です。\n[その1](https://adventar.org/calendars/10127)はこっち\n\n## 何を書けばいいの？\n技術的なお話はもちろん、真面目なネタやオタクなネタでも何でもいいです。なんなら作り話でもなんでもいいです。後ろにあるリンクから過去のアドベントカレンダーを見れば雰囲気がわかります。\n\n## 誰が書けるの？\n電通大生っぽかったら、誰でもいいです。電通大生っぽかったら、誰でもいいんですよ。\n\n## 参加したいが、ネタがないです\nまずは参加登録してから悩みましょう。あなたの身の回りには、知らぬ間にネタで溢れかえっています。学校のことやバイトのこと、生涯を誓った推しのことやライフハックなど、書けそうって思えるものならなんでもOKです。\n\n\n過去のAdvent Calendar\n[UEC Advent Calendar 2013](https://adventar.org/calendars/113)\n[UEC Advent Calendar 2014](https://adventar.org/calendars/335)\n[UEC Advent Calendar 2015](https://adventar.org/calendars/726)\n[UEC Advent Calendar 2016](https://adventar.org/calendars/1953)\n[UEC Advent Calendar 2017](https://adventar.org/calendars/2376)\n[UEC Advent Calendar 2018](https://adventar.org/calendars/3569)\n[UEC Advent Calendar 2019](https://adventar.org/calendars/4393)\n[UEC Advent Calendar 2020](https://adventar.org/calendars/5070)\n[UEC 2 Advent Calendar 2020](https://adventar.org/calendars/5276)\n[UEC Advent Calendar 2021](https://adventar.org/calendars/6400)\n[UEC 2 Advent Calendar 2021](https://adventar.org/calendars/6598)\n[UEC Advent Calendar 2022](https://adventar.org/calendars/7581)\n[UEC 2 Advent Calendar 2022](https://adventar.org/calendars/7586)\n[UEC Advent Calendar 2023](https://adventar.org/calendars/8698)\n[UEC 2 Advent Calendar 2023](https://adventar.org/calendars/8704)\n\n### P.S.\n2025年のUEC Advent Calendarを作ろうとしているそこのあなた\n開発者ツールでheadタグの中を見るとMarkdownが載ってるからコピペしてね",
+    "image": "https://adventar.org/og_image.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://adventar.org/calendars/11571",
+    "domain": "adventar.org",
+    "title": "UEC",
+    "description": "# 電通大生による電通大生のためのAdvent Calendar 2025\n## これはなに？\n12/1から12/25のクリスマスまで、毎日電通大生の有志が記事を書いて、カレンダーを電通大に染める企画です。例年、知らぬ間に有志によって動いています。\n\n## 何を書けばいいの？\n技術的なお話はもちろん、真面目なネタやオタクなネタでも何でもいいです。なんなら作り話でもなんでもいいです。後ろにあるリンクから過去のアドベントカレンダーを見れば雰囲気がわかります。\n\n## 誰が書けるの？\n電通大生っぽかったら、誰でもいいです。電通大生っぽかったら、誰でもいいんですよ。\n\n## 参加したいが、ネタがないです\nまずは参加登録してから悩みましょう。あなたの身の回りには、知らぬ間にネタで溢れかえっています。学校のことやバイトのこと、生涯を誓った推しのことやライフハックなど、書けそうって思えるものならなんでもOKです。\n\n\n過去のAdvent Calendar\n[UEC Advent Calendar 2013](https://adventar.org/calendars/113)\n[UEC Advent Calendar 2014](https://adventar.org/calendars/335)\n[UEC Advent Calendar 2015](https://adventar.org/calendars/726)\n[UEC Advent Calendar 2016](https://adventar.org/calendars/1953)\n[UEC Advent Calendar 2017](https://adventar.org/calendars/2376)\n[UEC Advent Calendar 2018](https://adventar.org/calendars/3569)\n[UEC Advent Calendar 2019](https://adventar.org/calendars/4393)\n[UEC Advent Calendar 2020](https://adventar.org/calendars/5070)\n[UEC 2 Advent Calendar 2020](https://adventar.org/calendars/5276)\n[UEC Advent Calendar 2021](https://adventar.org/calendars/6400)\n[UEC 2 Advent Calendar 2021](https://adventar.org/calendars/6598)\n[UEC Advent Calendar 2022](https://adventar.org/calendars/7581)\n[UEC 2 Advent Calendar 2022](https://adventar.org/calendars/7586)\n[UEC Advent Calendar 2023](https://adventar.org/calendars/8698)\n[UEC 2 Advent Calendar 2023](https://adventar.org/calendars/8704)\n[UEC Advent Calendar 2024](https://adventar.org/calendars/10127)\n[UEC 2 Advent Calendar 2024](https://adventar.org/calendars/10198)\n\n### P.S.\n2026年のUEC Advent Calendarを作ろうとしているそこのあなた\n開発者ツールでheadタグの中を見るとMarkdownが載ってるからコピペしてね",
+    "image": "https://adventar.org/og_image.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://adventar.org/calendars/11846",
+    "domain": "adventar.org",
+    "title": "UEC2",
+    "description": "# 電通大生による電通大生のためのAdvent Calendar 2025\n## これはなに？\n12/1から12/25のクリスマスまで、毎日電通大生の有志が記事を書いて、カレンダーを電通大に染める企画です。例年、知らぬ間に有志によって動いています。\n\nこのAdvent Calendarはその2です。\nその1は[こっち](https://adventar.org/calendars/11571)\n\n## 何を書けばいいの？\n技術的なお話はもちろん、真面目なネタやオタクなネタでも何でもいいです。なんなら作り話でもなんでもいいです。後ろにあるリンクから過去のアドベントカレンダーを見れば雰囲気がわかります。\n\n## 誰が書けるの？\n電通大生っぽかったら、誰でもいいです。電通大生っぽかったら、誰でもいいんですよ。\n\n## 参加したいが、ネタがないです\nまずは参加登録してから悩みましょう。あなたの身の回りには、知らぬ間にネタで溢れかえっています。学校のことやバイトのこと、生涯を誓った推しのことやライフハックなど、書けそうって思えるものならなんでもOKです。\n\n\n過去のAdvent Calendar\n[UEC Advent Calendar 2013](https://adventar.org/calendars/113)\n[UEC Advent Calendar 2014](https://adventar.org/calendars/335)\n[UEC Advent Calendar 2015](https://adventar.org/calendars/726)\n[UEC Advent Calendar 2016](https://adventar.org/calendars/1953)\n[UEC Advent Calendar 2017](https://adventar.org/calendars/2376)\n[UEC Advent Calendar 2018](https://adventar.org/calendars/3569)\n[UEC Advent Calendar 2019](https://adventar.org/calendars/4393)\n[UEC Advent Calendar 2020](https://adventar.org/calendars/5070)\n[UEC 2 Advent Calendar 2020](https://adventar.org/calendars/5276)\n[UEC Advent Calendar 2021](https://adventar.org/calendars/6400)\n[UEC 2 Advent Calendar 2021](https://adventar.org/calendars/6598)\n[UEC Advent Calendar 2022](https://adventar.org/calendars/7581)\n[UEC 2 Advent Calendar 2022](https://adventar.org/calendars/7586)\n[UEC Advent Calendar 2023](https://adventar.org/calendars/8698)\n[UEC 2 Advent Calendar 2023](https://adventar.org/calendars/8704)\n[UEC Advent Calendar 2024](https://adventar.org/calendars/10127)\n[UEC 2 Advent Calendar 2024](https://adventar.org/calendars/10198)\n[UEC Advent Calendar 2025](https://adventar.org/calendars/11571)\n\n### P.S.\n2026年のUEC Advent Calendarを作ろうとしているそこのあなた\n開発者ツールでheadタグの中を見るとMarkdownが載ってるからコピペしてね",
+    "image": "https://adventar.org/og_image.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://adventar.org/calendars/8698",
+    "domain": "adventar.org",
+    "title": "UEC Advent Calendar 2023 - Adventar",
+    "description": "# 電通大生による電通大生のためのAdvent Calendar 2023\n## これはなに？\n12/1から12/25のクリスマスまで、毎日電通大生の有志が記事を書いて、カレンダーを電通大に染める企画です。例年、知らぬ間に有志によって動いています。\n~~もしこのカレンダーが埋まったら、その2を作ろうと思います。~~\n1時間49分で埋まりました\n[その2](https://adventar.org/calendars/8704)を立てました。\n\n## 何を書けばいいの？\n技術的なお話はもちろん、真面目なネタやオタクなネタでも何でもいいです。なんなら作り話でもなんでもいいです。後ろにあるリンクから過去のアドベントカレンダーを見れば雰囲気がわかります。\n\n## 誰が書けるの？\n電通大生っぽかったら、誰でもいいです。電通大生っぽかったら、誰でもいいんですよ。\n\n## 参加したいが、ネタがないです\nまずは参加登録してから悩みましょう。あなたの身の回りには、知らぬ間にネタで溢れかえっています。学校のことやバイトのこと、生涯を誓った推しのことやライフハックなど、書けそうって思えるものならなんでもOKです。\n\n\n過去のAdvent Calendar\n[UEC Advent Calendar 2013](https://adventar.org/calendars/113)\n[UEC Advent Calendar 2014](https://adventar.org/calendars/335)\n[UEC Advent Calendar 2015](https://adventar.org/calendars/726)\n[UEC Advent Calendar 2016](https://adventar.org/calendars/1953)\n[UEC Advent Calendar 2017](https://adventar.org/calendars/2376)\n[UEC Advent Calendar 2018](https://adventar.org/calendars/3569)\n[UEC Advent Calendar 2019](https://adventar.org/calendars/4393)\n[UEC Advent Calendar 2020](https://adventar.org/calendars/5070)\n[UEC Advent Calendar 2021](https://adventar.org/calendars/6400)\n[UEC Advent Calendar 2022](https://adventar.org/calendars/7581)\n[UEC 2 Advent Calendar 2022](https://adventar.org/calendars/7586)\n\n### P.S.\n2024年のUEC Advent Calendarを作ろうとしているそこのあなた\n開発者ツールでheadタグの中を見るとMarkdownが載ってるからコピペしてね",
+    "image": "https://adventar.org/og_image.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://adventar.org/calendars/8704",
+    "domain": "adventar.org",
+    "title": "UEC 2 Advent Calendar 2023 - Adventar",
+    "description": "# 電通大生による電通大生のためのAdvent Calendar 2023 その2\n## これはなに？\n12/1から12/25のクリスマスまで、毎日電通大生の有志が記事を書いて、カレンダーを電通大に染める企画です。例年、知らぬ間に有志によって動いています。\n\nこのAdvent Calendarはその2です。\n[その1](https://adventar.org/calendars/8698)はこっち\n\n## 何を書けばいいの？\n技術的なお話はもちろん、真面目なネタやオタクなネタでも何でもいいです。なんなら作り話でもなんでもいいです。後ろにあるリンクから過去のアドベントカレンダーを見れば雰囲気がわかります。\n\n## 誰が書けるの？\n電通大生っぽかったら、誰でもいいです。電通大生っぽかったら、誰でもいいんですよ。\n\n## 参加したいが、ネタがないです\nまずは参加登録してから悩みましょう。あなたの身の回りには、知らぬ間にネタで溢れかえっています。学校のことやバイトのこと、生涯を誓った推しのことやライフハックなど、書けそうって思えるものならなんでもOKです。\n\n\n過去のAdvent Calendar\n[UEC Advent Calendar 2013](https://adventar.org/calendars/113)\n[UEC Advent Calendar 2014](https://adventar.org/calendars/335)\n[UEC Advent Calendar 2015](https://adventar.org/calendars/726)\n[UEC Advent Calendar 2016](https://adventar.org/calendars/1953)\n[UEC Advent Calendar 2017](https://adventar.org/calendars/2376)\n[UEC Advent Calendar 2018](https://adventar.org/calendars/3569)\n[UEC Advent Calendar 2019](https://adventar.org/calendars/4393)\n[UEC Advent Calendar 2020](https://adventar.org/calendars/5070)\n[UEC Advent Calendar 2021](https://adventar.org/calendars/6400)\n[UEC Advent Calendar 2022](https://adventar.org/calendars/7581)\n[UEC 2 Advent Calendar 2022](https://adventar.org/calendars/7586)\n\n### P.S.\n2024年のUEC Advent Calendarを作ろうとしているそこのあなた\n開発者ツールでheadタグの中を見るとMarkdownが載ってるからコピペしてね",
+    "image": "https://adventar.org/og_image.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://azumino.pages.dev/blog/20240005-uec-vpn/",
+    "domain": "azumino.pages.dev",
+    "title": "必要な通信だけを大学VPN経由にしてみた",
+    "description": "学内や学内限定サービスへの通信のみを大学のVPN経由にするよう設定してみた話。",
+    "image": "https://azumino.pages.dev/ogp-default.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://azumino.pages.dev/misc/yuino-dajare/",
+    "domain": "azumino.pages.dev",
+    "title": "ゆいのだじゃれデータベース",
+    "description": "ゆいのだじゃれデータベースのツイートを一覧表示します。",
+    "image": "https://azumino.pages.dev/ogp-default.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://dynabook.com/direct/w6rzmx7xbl.html",
+    "domain": "dynabook.com",
+    "title": "RZ/MX Webモデル ダークテックブルー/Windows 11 Pro 64ビット/14.0型WUXGA/W6RZMX7XBL/インテル Core Ultra 7 プロセッサー 155H/16GBメモリ/512GB SSD/Officeなし/インテル Arc グラフィックス",
+    "description": "",
+    "image": "https://dynabook.com/direct/media/catalog/product/cache/1118e54bcadb6ad55325b95a8b94638d/r/z/rzmx-blue-01-front-win11pro.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://forest.watch.impress.co.jp/library/software/chattecancel/",
+    "domain": "forest.watch.impress.co.jp",
+    "title": "窓の杜",
+    "description": "「ChatteringCanceler（マウスチャタリングキャンセラ）」マウスの“チャタリング”と呼ばれる誤作動をソフトウェア的に修正できるソフト",
+    "image": "https://forest.watch.impress.co.jp/library/img/review/11282/chattecancel.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://forum.digikey.com/t/usb-type-c-5v-3a-15w/10466",
+    "domain": "forum.digikey.com",
+    "title": "USB Type-Cを使用して5Vで最大3A（15W）を得る簡単な方法",
+    "description": "今日私が書いているのは、5Vで最大3Aを得る簡単な方法です。これは、エンドデバイスのUSB-Cコネクタ上の2つの抵抗から電流シンクエンドデバイスにUSB Type-C規格に準拠して使用許可される電源です。これはアップストリームフェーシングポート（UFP）として知られています。  この通信は双方向で行われますが、USB Type-C規格には、電源、つまり2つの抵抗を使用してエンドデバイスに供給できる電流量を通知するダウンストリームフェーシングポート（DFP）の仕様規格もあります。ここではそれに立ち入ることはしません。  また、USB Power Delivery（PD）には、デジタルハンドシェイクデバイスと電源がネゴシエーションする規格があり、電圧を5V以上に上げてワット数と電流を増やすことができます。それはまた別の話なので、今回は言及しません。  私が言っているのは、エンドデバイスのコネクタのアースに接続された2つのCCラインに2つの5.1K 1％ 抵抗を付けるだけで、最大3アンペアで5Vを得ることができるということです。これは本当です。  このことを例を用いて説明します。Sparkf...",
+    "image": "https://global.discourse-cdn.com/digikey/original/2X/a/a2e514bfd1917bcff11f3e8f94c3133147918e63.jpeg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://github.com/DG-7D/YuinoDajare",
+    "domain": "github.com",
+    "title": "GitHub - DG-7D/YuinoDajare: ゆいくんのだじゃれ集",
+    "description": "ゆいくんのだじゃれ集. Contribute to DG-7D/YuinoDajare development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/8d86fd6d57b8824bc79edbe6c99de042184310cd5d533910f21b5a350928bda0/DG-7D/YuinoDajare",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://github.com/Yuki-Yui/Classroom-Mod",
+    "domain": "github.com",
+    "title": "GitHub - Yuki-Yui/Classroom-Mod: Google Classroomを使いやすくするための拡張機能です。",
+    "description": "Google Classroomを使いやすくするための拡張機能です。. Contribute to Yuki-Yui/Classroom-Mod development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/2864c3750f1ce5a21a2d2bdc897595551f4e24f32719bf02530ea46c24b95125/Yuki-Yui/Classroom-Mod",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://github.com/Yuki-Yui/GakumuJouhousystem_Default_Select",
+    "domain": "github.com",
+    "title": "GitHub - Yuki-Yui/GakumuJouhouSystem-DefaultSelect: 学務情報システムのシラバス検索画面のデフォルト値を変更する",
+    "description": "学務情報システムのシラバス検索画面のデフォルト値を変更する. Contribute to Yuki-Yui/GakumuJouhouSystem-DefaultSelect development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/34ec68cfb63c9275ba9645e4b3434055804b2993a87d05fb9f2ebf94cd4980e9/Yuki-Yui/GakumuJouhouSystem-DefaultSelect",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://github.com/Yuki-Yui/GakumuJouhousystem_GPA4",
+    "domain": "github.com",
+    "title": "GitHub - Yuki-Yui/GakumuJouhouSystem-GPA4: 学務情報システムの成績を全部「秀」にする",
+    "description": "学務情報システムの成績を全部「秀」にする. Contribute to Yuki-Yui/GakumuJouhouSystem-GPA4 development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/faae7d82b8d50b83eac69f7bde4f779896d0db2bb2ac57e607578e17153b73a2/Yuki-Yui/GakumuJouhouSystem-GPA4",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://github.com/Yuki-Yui/Tsumami3D",
+    "domain": "github.com",
+    "title": "GitHub - Yuki-Yui/Tsumami3D: つまみさんの3Dモデル",
+    "description": "つまみさんの3Dモデル. Contribute to Yuki-Yui/Tsumami3D development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/528ad3d66ca2131034d430e272f4e474a37aa5394e858dcc5ccfc79abe234d6a/Yuki-Yui/Tsumami3D",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://github.com/Yuki-Yui/portable-fan",
+    "domain": "github.com",
+    "title": "GitHub - Yuki-Yui/CPU-PortableFan",
+    "description": "Contribute to Yuki-Yui/CPU-PortableFan development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/afe302163d4bc9915fc1d9bc67efc0ba1878a9bebc9522ed7f23116456ba179b/Yuki-Yui/CPU-PortableFan",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://hanabi.csa.gr.jp/",
+    "domain": "hanabi.csa.gr.jp",
+    "title": "第40回調布花火",
+    "description": "2025/9/20 (土) at 調布市多摩川周辺 開会式18:00- | 打ち上げ18:15-19:15 ※荒天中止",
+    "image": "https://hanabi.csa.gr.jp/assets/img/common/OGP_2025.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://home.jeita.or.jp/pc_tablet/guideline/battery3.html",
+    "domain": "home.jeita.or.jp",
+    "title": "JEITAバッテリ動作時間測定法（MENU）",
+    "description": "",
+    "image": "",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://integer13.wordpress.com/2018/04/06/lg-31mu97-not-powering-on-how-to-repair-this-piece-of-sht/",
+    "domain": "integer13.wordpress.com",
+    "title": "LG 31MU97 not powering on – How to repair this piece of sh*t",
+    "description": "Update: There seems to be an updated chip available on ebay. If my procedure does not work and you have some soldering skills you find the chip here:  (Thanks to George) Update 2: I have attached t…",
+    "image": "https://integer13.wordpress.com/wp-content/uploads/2018/04/remove-back.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://ja.aliexpress.com/ssr/300000512/jp2024update",
+    "domain": "ja.aliexpress.com",
+    "title": "JP2024update",
+    "description": "",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/HTB18eCBQXXXXXXfXXXX760XFXXXa.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://jp.aukey.com/products/10000mah-power-bank-pb-y36",
+    "domain": "jp.aukey.com",
+    "title": "10000mAh モバイルバッテリー PB-Y36",
+    "description": "",
+    "image": "https://img.myshopline.com/image/store/2000008507/1612767757051/344e12ba03224b8e92af05d81bc69485_1800x.jpeg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://jp.daisonet.com/products/4550480089379?srsltid=AfmBOorcchqRFmJ-QMwepdpMY9t4EdlwjgaLw-7kRadBTdc7cT3mMUYp",
+    "domain": "jp.daisonet.com",
+    "title": "完全ワイヤレスイヤホン（ＴＷＳ００１、ホワイト）",
+    "description": "原産国：中国 商品サイズ：充電ケース 7cm3cm3cm イヤホン 2.2cm2.7cm1.6cm USBケーブル 26cm1.4cm0.7cm 内容量：1個入 材質：イヤホン、充電ケース筐体：ABS樹脂 イヤピース：シリコーンゴム 種類：アソートなし リズム際立つ 迫力の重低音 ハンズフリー通話対応 Bluetooth 5.0 対応 再生時間 約10時間 イヤホン4時間 通信方式：Bluetooth標準規格 Ver5.0 出力：Bluetooth標準規格",
+    "image": "http://jp.daisonet.com/cdn/shop/products/4550480089379_10_28c343c3-8290-4fe9-bad8-e824fd8d1df5.jpg?v=1748330053",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://jp.daisonet.com/products/4550480211886?_pos=1&_sid=d4352f135&_ss=r",
+    "domain": "jp.daisonet.com",
+    "title": "完全ワイヤレスイヤホン（ＴＷＳ００２）",
+    "description": "原産国：中国 材質：イヤホン、充電ケース：ＡＢＳ樹脂、イヤーピース：シリコーンゴム 商品サイズ：7cm ×2.7559cm ×2.7cm 内容量：1個入 種類：アソートなし 聴き心地のいい華やかな音色 片耳でも使える ハンズフリー通話対応 音声アシスタント対応 最大再生約１8時間 耳元すっきり　コンパクトデザイン 聴き心地のいい華やかな音色 片耳でも使える ハンズフリー通話対応 音声アシスタント対応 最大再生約１8時間",
+    "image": "http://jp.daisonet.com/cdn/shop/files/20b007330015308f20cb6f40279fd698.jpg?v=1747826352",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://jp.daisonet.com/products/4550746010505",
+    "domain": "jp.daisonet.com",
+    "title": "ＧａＮ　ＵＳＢ充電器（ＰＯＷＥＲ　ＤＥＬＩＶＥＲＹ３０Ｗ、ブラック）",
+    "description": "原産国：中国 材質：本体：ポリカーボネート 商品サイズ：本体サイズ（プラグ収納時）：W32㎜、L32㎜、Ｈ36㎜、本体サイズ（プラグ展開時）：W32㎜、L32㎜、Ｈ52㎜ 内容量：1個入 種類：なし 持ち運び便利　極小サイズ GaN（Gallium Nitride）採用 急速充電充電器 収納型プラグ GaN採用で小型・高効率 USB PD＋PPSでスマート急速充電 GaN（窒化ガリウム） 高効率で、 小型でもパワフルな充電を実現。 USB Power Delivery（USB PD） 機器に合わせて電力を最適に供給する国際規格。 スマートで安全な急速充電が可能。 PPS（Programmable Power Supply） 電圧と電流を細かく調整し、デバイスに最適な充電を行う新技術。 ※本製品はUSB PD準拠品 USB POWER DELIVERYの規格に準拠した安全設計 Type-C●写真・イラストはイメージです。 USB PD対応機種とUSB PD対応ケーブルを接続することで最大30Wで充電される。 USB PD非対応の機種でも充電は可能ですが、最大15Wとなる。 定格入力 AC 100-240V〜50-60Hz 0.6A Max 定格出力 （USB-PD）DC 5V⎓3A ／ 9V⎓3A ／ 12V⎓2.5A ／ 15V⎓2A ／ 20V⎓1.5A PPS：5V-11V⎓3A ／ 5V-16V⎓2A 筐体サイズ 約 W32mm✕L32mm✕H36mm（プラグを除く） 対応機種 iPhone／iPad／Androidスマートフォン、タブレット／MacBook Air 13インチ 30Wを超える出力を必要とするノートパソコンには絶対に使用しない。 ①本品のプラグを家庭用コンセントに差し込む。 ※直接家庭用コンセントに接続する。 ②USB規格に準拠したケーブルを本品に接続後、対応機種に接続する。 ※定格出力を超える機器には使用不可。 ※USB PD対応機種とUSB PD対応ケーブルを接続することで最大30Wで充電される。 ※USB PD非対応の機種でも充電は可能だが、最大15Wとなる。 ※接続される機器により、使用中に本品が高温になる場合あり。使用上に問題は無く正常ではあるが、やけどなどの恐れがあるため注意して使用する。 ※使用後は必ずコンセントからプラグを抜く。不要な長時間の充電は、火災、故障の原因となる場合あり。 -10℃〜40℃の環境下で保管。（結露なきこと） ●本品を安全に使用するために、使用上の注意を必ず読み、内容をよく理解した上で使用する ●商品の中に説明書が添付されている、使用前に必ず読む。読んだ後は手元に保管 ●iPhone、iPad、MacBookは、米国および他の国々で登録されたApple Inc.の商標 ●充電ケーブルは別売 ●本品を安全に使用するために、使用上の注意を必ず読み、内容をよく理解した上で使用する ここに記載の警告・注意事項を守らない場合、お客さまや第三者の方々への危害（負傷・障害・死亡）、財産への損害（故障・破損・破壊・損失）を与えたり、その原因となる可能性あり ●Apple製品を充電する際は、Apple純正あるいは、認証取得済のケーブルを使用する ●USB規格に準拠したケーブルを使用する。規格外のケーブルは使用しない ●すべての対応機種への充電を保証するものではない。機種によっては充電できない場合あり ●USBからの充電に対応していない機種を接続しない ●モバイルバッテリーなど、対応機種以外は接続しない ●変換コネクターなどを使用して接続しない ●USBハブなどを使用して複数の機種を接続しない ●USBポートにホコリやゴミが入らないよう注意。万一異物がUSBポートに入り込んだ場合は、異物を取り除いてから接続する ●接続機種の充電が完了したらすみやかに取り外す。本品が機種や電源に接続された状態で放置しない ●接続機種の充電が開始しない場合や、本品が発熱する場合は使用中止 ●万一煙が出たり異臭がしたりした場合は、直ちに接続機種を取り外し、本品を電源から取り外す ●落としたり、強い衝撃や大きな圧力を加えない ●本品を使用しながら接続機種の操作をしない ●本品を使用しない場合は機種や電源から取り外して保管 ●使用中は本品の表面を長時間触れないように注意。低温火傷をする恐れあり ●本品を次のような場所で使用・保管しない。強い磁気が発生する場所、静電気・電気的ノイズが発生する場所、結露する場所、漏電・漏水の危険がある場所、高温多湿の場所。直射日光の当たる場所、火気の周辺、熱気のこもる場所、ホコリの多い場所 ●5℃〜35℃の屋内環境以外で使用しない ●iPhone、iPad、MacBookは、米国および他の国々で登録されたApple Inc.の商標 ●充電ケーブルは別売●パッケージに記載の会社名・商品名は各社の商標・登録商標●用途外に使用しない●指定電圧以外の電源での使用禁止●コネクターは接続方向にまっすぐ差し込む●分解・改造をしない●使用中に雷が発生したら使用中止●水ぬれ注意●ぬれた手で触らない●静電気を帯びた手で触らない●直射日光・高温多湿を避け使用・保管●火や熱源のそばに置かない●毛布や布団をかぶるなど、本品に熱がこもる環境で使用しない●子どもの手の届かない場所で使用・保管●屋外使用不可●パッケージに記載の会社名・商品名は各社の商標・登録商標●生産に万全を期しておりますが、万一不良の場合にはお買い上げ店にてお取り替えさせていただきます。本品使用目的以外の使用に起因するなど、本品の欠陥に基づかない損害については当社では責任を負いかねます。あらかじめご了承の上お買い求めください。",
+    "image": "http://jp.daisonet.com/cdn/shop/files/ed5ec253619b3935d0efc3444b1b1e3c.jpg?v=1784597775",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://jp.daisonet.com/products/4984279770429",
+    "domain": "jp.daisonet.com",
+    "title": "発熱防止機能搭載　Ｃ　ｔｏ　Ｃケーブル",
+    "description": "原産国：中国 材質：PVC 商品サイズ：108.5cm ×1.1cm ×0.6cm 内容量：1個入 種類：アソートなし 発熱防止機能搭載のC to Cケーブルになります。 USBポートから充電できるスマートフォン、ゲーム機など充電可能 コネクタ形状１：ＵＳＢＣ、コネクタ形状２：ＵＳＢＣ、長さ：１ｍ、カラー：ホワイト　 スマートフォン、その他電子機器の充電・データ転送が可能です。",
+    "image": "http://jp.daisonet.com/cdn/shop/files/4a00861ea466438a1f38ae3510042bb5.jpg?v=1755575838",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://kakaku.com/pc/note-pc/itemlist.aspx?pdf_Spec105=29&pdf_Spec109=1&pdf_Spec116=2&pdf_Spec219=2073600,2304000,3686400,4096000&pdf_Spec301=13.3,13.5,14&pdf_Spec307=512-&pdf_Spec308=16-&pdf_so=p1",
+    "domain": "kakaku.com",
+    "title": "価格.com - OS:Windows 11 Homeのノートパソコン 価格の安い順 (2in1タイプ:コンバーチブル,Office有無:Office無し,解像度:フルHD (1920x1080),解像度:WUXGA (1920x1200))",
+    "description": "OS:Windows 11 Homeのノートパソコン製品一覧 価格の安い順！たくさんの製品の中から、価格やスペック、ランキング、満足度など、さまざまな条件を指定して自分にピッタリの製品を簡単に探し出すことができます。(2in1タイプ:コンバーチブル,Office有無:Office無し,解像度:フルHD (1920x1080),解像度:WUXGA (1920x1200))",
+    "image": "https://img1.kakaku.k-img.com/images/kakaku_logo.ico",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://kakaku.com/pc/note-pc/itemlist.aspx?pdf_Spec105=29&pdf_Spec116=2&pdf_Spec120=1&pdf_Spec219=2073600,2304000&pdf_Spec301=13.3,13.5,14&pdf_Spec302=7-&pdf_Spec303=-1.2&pdf_Spec307=512-&pdf_Spec308=16-&pdf_so=p1&lid=facet_suggest_0020_cancel",
+    "domain": "kakaku.com",
+    "title": "価格.com - OS:Windows 11 Homeのノートパソコン 価格の安い順 (Office有無:Office無し,表面処理:ノングレア(非光沢),解像度:フルHD (1920x1080),解像度:WUXGA (1920x1200),画面サイズ:13.3型(インチ))",
+    "description": "OS:Windows 11 Homeのノートパソコン製品一覧 価格の安い順！たくさんの製品の中から、価格やスペック、ランキング、満足度など、さまざまな条件を指定して自分にピッタリの製品を簡単に探し出すことができます。(Office有無:Office無し,表面処理:ノングレア(非光沢),解像度:フルHD (1920x1080),解像度:WUXGA (1920x1200),画面サイズ:13.3型(インチ))",
+    "image": "https://img1.kakaku.k-img.com/images/kakaku_logo.ico",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://lnln.dev/blog/2024-04-03/",
+    "domain": "lnln.dev",
+    "title": "工研新歓ブログリレー2024 〜パソコンいじりの話〜",
+    "description": "趣味の工作の記録",
+    "image": "https://lnln.dev/blog/2024-04-03/small-thumbnail.webp",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://pcniki.com/ch341a-bios/",
+    "domain": "pcniki.com",
+    "title": "CH341Aを使ってBIOSの書き換えを行う",
+    "description": "ROMライターのCH341Aを使ってBIOSの書き換えを行う方法を紹介します。",
+    "image": "https://pcniki.com/wp-content/uploads/2023/03/ch341a-bios.webp",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://rokemoba.com/smartphone/softbank-sintokusuru-support/#change",
+    "domain": "rokemoba.com",
+    "title": "ソフトバンク「新トクするサポート」を完全解説！罠があるって本当？返却方法まで紹介 | ロケホン",
+    "description": "新トクするサポートとは、お得にスマホを購入するためのソフトバンクの料金プログラムです。 具体的には、一定期間が経過した後に端末をソフトバンクに返却することで、残りの分割払いの支払いが免除されるサービスです。 最大24回/36回分の分割払いが",
+    "image": "https://rokemoba.com/smartphone/wp-content/uploads/2022/10/-2022-10-24-11.45.42-e1666579581280.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://text.univ.coop/puk/START/uec/entrance/entrance_164.html",
+    "domain": "text.univ.coop",
+    "title": "2025年度　電通大生協推奨コンピュータ\r\nほか教材のご案内",
+    "description": "電気通信大学生協は、受験生・新入生のみなさまの受験、合格、ご入学準備、そしてご入学後からご卒業まで、みなさまの勉学・研究生活を、応援し続けます。2025年度　電通大生協推奨コンピュータ\r\nほか教材のご案内",
+    "image": "https://text.univ.coop/favicon.ico",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://thkr64.site/2023/12/20/sapporo/",
+    "domain": "thkr64.site",
+    "title": "クレカ・ポイ活・飛行機オタクの書く弾丸札幌旅行記",
+    "description": "この記事は、UEC 2 Advent Calendar 2023 の20日目の記事です。昨日の記事は、nadegataさんの「MediaPipeをMotionBuilderで実行する」でした。VLLのダンス、モーションについての技術記事です",
+    "image": "https://thkr64.site/wp-content/uploads/2023/12/Sapporo_Title_Sapporp.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://ugreen.jp/products/nexode-20000mah-2way-charger-100w",
+    "domain": "ugreen.jp",
+    "title": "UGREEN Nexode 20000mAh 2way急速充電モバイルバッテリー 100W USB-C to USB-Cケーブル付き",
+    "description": "強く、たくましく、使いやすく  PD対応USB-Cポートを2つ搭載。最大100Wの高出力仕様でノートPCにも急速充電できます。 大容量20000mAhのバッテリーや、過電圧・電子回路のショート防止などの保護システムも内蔵。高性能かつ安全面に優れた1台です。",
+    "image": "http://ugreen.jp/cdn/shop/files/25188-2.png?v=1726231580",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://uramichifx.hatenablog.com/entry/2019/01/05/211638",
+    "domain": "uramichifx.hatenablog.com",
+    "title": "CH341AでASRockマザーのBIOS書き換えた件 - 裏を歩けば花の山",
+    "description": "--------------------------------------------- ブログランキング参加中です。ポチッと応援お願いしますm(__)m↓↓↓↓↓↓↓↓↓↓↓ にほんブログ村 --------------------------------------------- 前回水洗いしたマザーの１つにASRock B75PRO3-Mがある。 前回記事はこちら↓ uramichifx.hatenablog.com 乾燥後、起動確認してみるが直っていない。 電源入りポストするが映像出力が無くビープ音が5回鳴る現象。 ビープ音5回はCPU エラーとなっているが他のCPUにしても変わらず…",
+    "image": "https://cdn.image.st-hatena.com/image/scale/01ff1e7cc02c6aeaf888579cf21d92d4ac30d122/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fu%2Furamichifx%2F20190105%2F20190105205703.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.ankerjapan.com/products/a2663",
+    "domain": "www.ankerjapan.com",
+    "title": "Anker Nano II 65W | Anker GaN II搭載の急速充電器",
+    "description": "Anker Nano II 65WならAnker (アンカー) Japan 公式オンラインストア。スマホ、タブレット端末、MacBook Airの充電をこれ一つで。持ち運びに便利な超コンパクト急速充電器です。",
+    "image": "https://www.ankerjapan.com/cdn/shop/products/1_f37c4752-e068-4d37-8371-ac1232ee2f6d_1200x1200.png?v=1625704370",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.au.com/mobile/tokusuru-program/",
+    "domain": "www.au.com",
+    "title": "スマホトクするプログラム | スマートフォン・携帯電話 | au",
+    "description": " スマホトクするプログラムの紹介ページ。対象のスマートフォンと同時にご加入、かつご加入後25カ月目に、プログラム加入機種を当社が回収で最終回支払い分のお支払いが不要！",
+    "image": "https://www.au.com/content/dam/au-com/common/icon/favicon.ico",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.casio.com/jp/scientific-calculators/product.FX-375ESA/",
+    "domain": "www.casio.com",
+    "title": "fx-375ES A | CASIO",
+    "description": "",
+    "image": "https://www.casio.com/content/dam/casio/product-info/locales/jp/ja/calc/product/scientific/F/FX/FX3/fx-375ESA/assets/fx-375ESA_F.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/",
+    "domain": "www.docomo.ne.jp",
+    "title": "いつでもカエドキプログラム",
+    "description": "ご加入のお客さまが「残価設定型24回の分割払い」で購入された対象機種を23か月目までに返却すると、24回目（残価）の分割支払金のお支払いが不要となります。さらに22か月目までに対象機種をご返却すると、ドコモがあらかじめ定めた額を毎月割引します。",
+    "image": "https://www.docomo.ne.jp/favicon.ico",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.elecom.co.jp/products/ECT-1550BK.html",
+    "domain": "www.elecom.co.jp",
+    "title": "一括スイッチ付上面5口+側面5口タップ5.0m",
+    "description": "",
+    "image": "https://www.elecom.co.jp/photo/p01/ECT-1550BK_01.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.mag-labo.com/?p=21367",
+    "domain": "www.mag-labo.com",
+    "title": "【廃番】HIDISC 卵サイズで PC も充電可能なモバイルバッテリー PD45W対応 HD2-MBPD45W10TGWH HIDISC 株式会社磁気研究所",
+    "description": "オンラインストアで購入 https://www.mag-labo.com/?p=21411 -",
+    "image": "https://www.mag-labo.com/wp/wp-content/uploads/2020/07/pac逕ｻ蜒・HD2-MBPD45W10TGWH_p2-scaled.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.pc-koubou.jp/magazine/39003",
+    "domain": "www.pc-koubou.jp",
+    "title": "Windows 10でアプリを自動起動させる方法 | パソコン工房 NEXMAG",
+    "description": "よく使うアプリを「スタートアップ」に登録し、Windows 10起動時にそのアプリを自動で起動させる方法と自動起動を停止させる方法をご紹介します。",
+    "image": "https://www.pc-koubou.jp/magazine/wp-content/uploads/2020/06/win10_apuri_19.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.softbank.jp/mobile/products/new-tokusuru-support/",
+    "domain": "www.softbank.jp",
+    "title": "新トクするサポート | スマートフォン・携帯電話 | ソフトバンク",
+    "description": "毎月の端末代金の負担を抑えておトクな「新トクするサポート」をご紹介します。",
+    "image": "https://cdn.softbank.jp/mobile/set/data/products/new-tokusuru-support/img/sns_icon_20240418.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.softbank.jp/online-shop/special/products/lineup/product-sales/iphone/?agncyId=sbm",
+    "domain": "www.softbank.jp",
+    "title": "店舗を探す | ソフトバンク",
+    "description": "ソフトバンクのショップのページです。お近くのソフトバンクショップを探すことができます。また、24時間いつでものりかえ・新規のお申し込みができたり、アクセサリー・周辺用品を購入できるオンラインショップをご紹介します。",
+    "image": "https://www.softbank.jp/site/set/common/shared/img/icon_softbank.gif",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.yodobashi.com/product/100000001001527869/",
+    "domain": "www.yodobashi.com",
+    "title": "ヨドバシ.com - ソニー SONY ハイブリッドイヤーピース SSサイズ ブラック EP-EX11SS B 通販【全品無料配達】",
+    "description": "スペアー用イヤーピースです。株式会社ヨドバシカメラはソニーの特約店です。ソニーの製品保証書のお届けと、保証に必要なヨドバシカメラの販売証明（納品書または領収書）が発行できますので、安心してご購入...",
+    "image": "https://image.yodobashi.com/product/100/000/001/001/527/869/100000001001527869_10203.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLb3njQecI1O-oVL8oqqo7YOEGPn_cmVND",
+    "domain": "www.youtube.com",
+    "title": "調布競馬",
+    "description": "",
+    "image": "https://i.ytimg.com/vi/DmCZY7Qjr2U/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDr-q4JCWKhP8KtKs-JWjPsw-I7jQ&days_since_epoch=20250",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=3reYPd0fW9Q",
+    "domain": "www.youtube.com",
+    "title": "調布競馬 3日目 第5競走 新馬王戦3日目 | ネイバオキリコミ",
+    "description": "・概要2022年10月21日(金) 19:49発走紙 800mm(直線)・着順1着 1番 ネイバオキリコミ中止 2番 レモナーノナレハテ中止 4番 オーバートップ取消 3番 エレファンススズカ",
+    "image": "https://i.ytimg.com/vi/3reYPd0fW9Q/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgYShWMA8=&rs=AOn4CLDtEKBYZjx9P0db4BXHq5BEFAkNhA",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=DcfaEgv_hlA",
+    "domain": "www.youtube.com",
+    "title": "調布競馬 4日目 第1競走 新馬王戦最終日 | オゼハカイザイダン",
+    "description": "・概要2022年10月28日(金) 19:20発走紙 800mm(直線)・着順1着 2番 オゼハカイザイダン2着 4番 オーバートップ中止 1番 ブツガイサイサイリ除外 3番 チョウフスミズルイ",
+    "image": "https://i.ytimg.com/vi/DcfaEgv_hlA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgYyhZMA8=&rs=AOn4CLATk3ROqglc5bwgj3di7hQ7vuLL2w",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=OVwAnCuI2SE",
+    "domain": "www.youtube.com",
+    "title": "【ダイソー購入品】完全ワイヤレスイヤホンの新型でた！？新しく発売されてパワーアップしてる！",
+    "description": "ダイソーで購入してきたものをご紹介します。今回は完全ワイヤレスイヤホンです。これ店で見て、アレ？ってなったんです。去年出てたのと同じかな？って思って・・・でもパッケージに見おぼえなかったから買ってみました。比べてみると去年紹介した完全ワイヤレスイヤホンTWS_G273ってのと同じ！でもよく見たら違っていてバージョ...",
+    "image": "https://i.ytimg.com/vi/OVwAnCuI2SE/maxresdefault.jpg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=jBfY9kp79rI",
+    "domain": "www.youtube.com",
+    "title": "調布競馬 2日目 第3競走 新馬王戦2日目 | サクラモッチリーン",
+    "description": "・概要2022年10月14日(金) 20:00発走紙 800mm(直線)・着順1着 1番 サクラモッチリーン2着 2番 オーバートップ中止 3番 ウタサンブラック中止 4番 オゼハカイザイダン",
+    "image": "https://i.ytimg.com/vi/jBfY9kp79rI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgZShlMA8=&rs=AOn4CLDZQgmBjNb70_BEYMb-ar3ofHLTAg",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://yuino.dev",
+    "domain": "yuino.dev",
+    "title": "トップ - ゆいのページ",
+    "description": "趣味で作っているサイトです。",
+    "image": "https://yuino.dev/images/thumbnail.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "https://zenn.dev/ueckoken/articles/83a7606a8ec96d",
+    "domain": "zenn.dev",
+    "title": "Zenn",
+    "description": "",
+    "image": "https://static.zenn.studio/images/logo-transparent.png",
+    "abs_path": "",
+    "mypage": false,
+    "auto_update": false
+  },
+  {
+    "url": "prime.html",
+    "domain": "yuino.dev",
+    "title": "素因数分解 - ゆいのページ",
+    "description": "リアルタイム素因数分解ができるページ。",
+    "image": "https://yuino.dev/images/thumbnail.png",
+    "abs_path": "/works/prime.html",
+    "mypage": true,
+    "auto_update": false
+  }
+]

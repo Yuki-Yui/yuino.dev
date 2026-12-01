@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ja">
+    
+<head>
+<!-- head_from -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" href="/images/favicons/favicon_yui.ico" id="favicon" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon-180x180.png">
+    <link rel="shortcut icon" type="image/png" sizes="512x512" href="/images/favicons/android-chrome-512x512.png">
+    <link rel="manifest" href="/images/favicons/manifest.json">
+    <link rel="stylesheet" href="/styles/style.css">
+    <link rel="stylesheet" href="/styles/og-card.css">
+    <link rel="stylesheet" href="/styles/omikuji.css">
+    <link rel="stylesheet" href="/styles/blog.css">
+    <link rel="stylesheet" href="/styles/ui.css">
+    <script src="/scripts/script.js" defer></script>
+    <script src="/scripts/Omikuji.js" defer></script>
+    <script src="/scripts/setting.js"></script>
+<!-- head_to -->
+    <title>個人サイトをセルフホストしてみた ①サーバー編 - ゆいブログ</title>
+    <meta name="description" content="「ゆいのページ」の裏側を紹介します。サーバー編とコンテンツ編に分けて書きます。">
+    <!-- OGP -->
+    <meta property="og:title" content="個人サイトをセルフホストしてみた ①サーバー編 - ゆいブログ" />
+    <meta property="og:image" content="https://yuino.dev/blog/2025003/images/thumbnail.jpg" />
+    <meta property="og:description" content="「ゆいのページ」の裏側を紹介します。サーバー編とコンテンツ編に分けて書きます。" />    
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ゆいのページ" />
+    <script src="../generate_blog_info.js" defer></script>
+    
+    <!-- シンタックスハイライト -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+</head>
+
+<body>
+<!-- header_from -->
+<header>
+    <div id="header_wrapper">
+        <hgroup id="top">
+            <a href="/" class="top_link">ゆいのページ</a>
+            <p>にゃーん</p>
+        </hgroup>
+        <figure id="icon">
+            <img src="/images/icon.jpg" alt="ゆいのアイコン">
+        </figure>
+        <button id="header_hamburger" onclick="hamburgerMenu()" aria-label="メニューを開閉する">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+<!-- header_to -->
+    <div id="main_wrapper">
+    <main>
+    <div class="box center">
+        <a href="/blog/"  class="top_link">ゆいブログ</a>
+    </div>
+    <div class="box">
+        <h1 class="no-titlebar">個人サイトをセルフホストしてみた ①サーバー編</h1>
+        <!-- <img src="" class="blog_photo" alt="記事のサムネイル"> -->
+        <div id="blog_info">
+            <div class="blog_title_tag" id="blog_info_tag"></div>
+            <p class="blog_title_date" id="blog_info_date">公開 yyyy/mm/dd</p>
+        </div>
+        <hr class="titlebar">
+        <p>
+            Windows環境でかんたん自宅サーバーを始めましょう。
+        </p>
+    </div>
+    <article class="box">
+        <h2 class="center no-titlebar">この記事は UEC 2 Advent Calendar 2025の24日目🎄の記事です。</h2>
+        <p>
+            ほかの人の記事は下のリンクから読めます。
+            <a href="https://adventar.org/calendars/11571" class="og-card" target="_blank">UEC Advent Calendar 2025 - Adventar</a>
+            <a href="https://adventar.org/calendars/11846" class="og-card" target="_blank">UEC 2 Advent Calendar 2025 - Adventar</a>
+        </p>
+        <!-- <p>
+            前回の記事は...です。次回の記事は...です。
+        </p> -->
+    </article>
+    
+    <article class="box">
+        <section class="blog_index">
+        <h2 class="no-titlebar">目次</h2>
+        <ol>
+            <li><a href="#section-1">はじめに</a></li>
+            <li><a href="#section-2">簡単な構成図</a></li>
+            <li><a href="#section-3">物理部分</a>
+                <ul>
+                    <li><a href="#section-3-1">サーバー本体（PC）</a></li>
+                    <li><a href="#section-3-2">ネットワーク</a></li>
+                </ul>
+            </li>
+            <li><a href="#section-4">ソフト部分</a>
+                <ul>
+                    <li><a href="#section-4-1">Apache</a></li>
+                    <li><a href="#section-4-2">PHP</a></li>
+                    <li><a href="#section-4-3">Cloudflare Tunnel</a></li>
+                </ul>
+            </li>
+            <li><a href="#section-5">ドメイン</a></li>
+            <li><a href="#section-6">おわりに</a></li>
+        </ol>
+
+        </section>
+    </article>
+
+    <article class="box">
+        <section>
+            <h2 id="section-1">はじめに</h2>
+            <p>
+                そういえばゆいのページについて書いてなかったなぁと思ったので紹介します。今回はサーバーについてのあれこれを書いて、（あるとしたら）次回はブログシステム（？）などのコンテンツについてのあれこれを書こうと思います。元情報が自分用メモで変なところがあるかも。
+            </p>
+        </section>
+        <section>
+            <h2 id="section-2">簡単な構成図</h2>
+            <p>
+                Windows上のApacheで建てたサーバーを、Cloudflare Tunnelを使ってインターネットに公開しています。ドメインはCloudflareで管理しています。ふつう自分のサーバーをインターネット上に公開するにはグローバルなIPアドレスの用意やポート開放などの作業が必要ですが、Cloudflare Tunnelを使うと、簡単に公開できます。
+            </p>
+            <div class="blog_photo_wrapper">
+                <img class="blog_photo" src="./images/architecture.png" alt="">
+                <span>簡単（雑）な構成図 Cloudflare Tunnelでインターネットに公開</span>
+            </div>
+        </section>
+        <section class="indent">
+            <h2 id="section-3">物理部分</h2>
+            <p>
+                サーバーを動かす物理部分の紹介です。
+            </p>
+            <div class="blog_photo_wrapper">
+                <img class="blog_photo" src="./images/server.jpeg" alt="サーバー本体の写真">
+                <span>上：ルーター（RTX830）下：サーバー本体（Macmini8,1）</span>
+            </div>
+            <section>
+                <h3 id="section-3-1">サーバー本体（PC）</h3>
+                <p>
+                    家に転がっていたMacmini8,1に、Windowsを入れて使っています。環境は以下の通りです。Macの課題として、Wake on LANが使えないので、なんとかしないとなーと思っています。
+                    <ul>
+                        <li>CPU: Intel Core i7-8700B</li>
+                        <li>RAM: 32GB</li>
+                        <li>SSD: 1TB NVMe</li>
+                        <li>OS: Windows 11 Pro</li>
+                        <li><a href="https://crystalidea.com/macs-fan-control">Macs Fan Control</a>を入れて、ファン速度を一定に</li>
+                        <li>自動のWindowsアップデートを無効化</li>
+                    </ul>
+                    サーバーを立ててみたい人は、電気代や発熱、騒音を考えて消費電力が低く、静穏性が高いPCを選ぶといいと思います。（最近だとN100とかN150とかを載せたミニPCとか？）
+                </p>
+            </section>
+            <section>
+                <h3 id="section-3-2">ネットワーク</h3>
+                <p>
+                    自宅のアパートでは、集合管理のルーターでVLANが切られ、各部屋まで来ているっぽいです。自分の部屋にルータ（Yamaha RTX830）を置いてネットを構築しています。サーバーは有線LANで接続しています。
+                </p>
+            </section>
+        </section>
+        <section class="indent">
+            <h2 id="section-4">ソフト部分</h2>
+            <p>
+                Apacheで建てたwebサーバーをCloudflare Tunnelでインターネットに公開しています。動的処理はPHPを使っています。
+            </p>
+            <section>
+                <h3 id="section-4-1">Apache</h3>
+                <p>
+                    インストールは公式のページがわかりやすいです（<a href="https://www.php.net/manual/en/install.windows.manual.php">Manual installation of pre-built binaries</a>）。いくつか設定を変えて運用しています。細かい設定例は気が向いたら書きます。
+                    <ul>
+                        <li>conf/path.conf を追加し、サーバーやソースフォルダのパスを設定しやすいようにした</li>
+                        <li>アクセスカウンターのファイルパスを環境変数として保存し、PHPで実行時に参照するようにした</li>
+                        <li>PHPの読み込み</li>
+                        <li>httpd_vhosts.conf を編集
+                            <ul>
+                                <li><a href="https://twitter.yuino.dev">twitter.yuino.dev</a>のリダイレクト</li>
+                                <li>末尾に「/」が付くと壊れるのの修正</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- <pre>
+                        <code class="language-yaml">
+const hello = (name) => console.log(`Hello, ${name}`);
+hello('world');
+                        </code>
+                    </pre> -->
+                </p>
+            </section>
+            <section>
+                <h3 id="section-4-2">PHP</h3>
+                <p>
+                    特に設定は変えておらず、標準のまま使っています。アクセスカウンターや<a href="/search/">サイト内検索</a>、<a href="/blog/">ブログ検索</a>（ブログ記事を開き、トップのタグをクリックでタグ検索）が動いています。
+                </p>
+            </section>
+            <section>
+                <h3 id="section-4-3">Cloudflare Tunnel</h3>
+                <p>
+                    インストールは公式のページがわかりやすいです（<a href="https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/do-more-with-tunnels/local-management/as-a-service/windows/">Cloudflare Tunnel Run as a service</a>）。よくレジストリの設定を忘れてサービスを停止できなくなるミスをやるので注意してください。サービスとして動かすと、PCの起動時に自動で立ち上がるので便利です。
+                </p>
+            </section>
+        </section>
+        <section>
+            <h2 id="section-5">ドメイン</h2>
+            <p>
+                ドメインはCloudflareで管理しています。Cloudflare Tunnelを使っているので、ついでにDNSも管理できて楽です。ちなみに年間1000円くらいです。
+                <a href="/blog/2023-11-19_01/" class="og-card" target="_blank">ドメインをCloudflareに移管した</a>
+            </p>
+        </section>
+        <section>
+            <h2 id="section-6">おわりに</h2>
+            <p>
+                最後まで読んでくれてありがとうございました。毎度のことながら遅れてすみません（なんとかクリスマスまでには間に合わせた）。自宅サーバーって意外に簡単に始められるんだなーっていうのが伝わればうれしいです。
+            </p>
+        </section>
+    </article>
+    
+    <!-- <div class="box">
+        <h2>移動距離</h2>
+        <p>
+            Googleマップでの記録です。精度は知りません。
+            <dl class="dllist">
+                <dt>徒歩</dt>
+                <dd></dd>
+                <dt>電車</dt>
+                <dd></dd>
+                <dt>バス</dt>
+                <dd></dd>
+            </dl>
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>講評</h2>
+        <p>
+
+        </p>
+    </div> -->    
+    <!-- <div class="blog_page_link_box">
+        <div class="blog_page_link box">
+            <p>前の記事</p>
+        </div>
+        <div class="blog_page_link box"><p>次の記事</p></div>
+    </div> -->
+
+    </main>
+<!-- aside_from -->
+    <aside>
+        <div id="aside_background" onclick="hamburgerMenu()"></div>
+        <nav class="box">
+            <h2>コンテンツ</h2>
+            <div>
+                <a href="/" class="aside_link_box">トップ</a>
+                <a href="/blog/" class="aside_link_box">ブログ</a>
+                <a href="/works/" class="aside_link_box">作品</a>
+                <a href="/album/" class="aside_link_box">アルバム</a>
+                <a href="/sns/" class="aside_link_box">SNS</a>
+                <a href="/env/" class="aside_link_box">環境紹介</a>
+                <a href="/others/" class="aside_link_box">その他</a>
+            </div>
+        </nav>
+        <div class="box">
+            <h2>サイト内検索</h2>
+            <p>サイト内の検索ができます。
+                <form action="/search/" method="get">
+                    <label for="searchTerm"></label>
+                    <div class="search_box">
+                        <input type="text" name="q" id="searchTerm" placeholder="検索" class="search_input">
+                        <button class="search_button" type="submit">
+                            <img class="search_mark" src="/images/search.png" alt="検索マーク">
+                        </button>
+                    </div>
+                </form>
+            </p>
+        </div>
+        <div class="box">
+            <h2>カウンター</h2>
+            <p class="counter">
+                <?php include($_SERVER['DOCUMENT_ROOT'] . '/counter/counter.php'); ?>
+                <a href="/counter/">詳細</a>
+            </p>
+        </div>
+        <div class="box">
+            <h2>おみくじ</h2>
+            <button id="omikuji" class="center" onclick="omikuji()">
+                おみくじをひく
+            </button>
+        </div>
+        <div id="card">
+            <div id="card_background" onclick="ClosePanel()"></div>
+            <div id="card_contents">
+                <div id="card_title1" class="card_title">運勢</div>
+                <div id="card_title2" class="card_title"></div>
+                <div id="card_message"></div>
+                <div id="card_tweet"></div>
+                <button id="card_close" onclick="ClosePanel()"><div>閉じる</div></button>
+            </div>
+        </div>
+        <div id="scrollButtonWrapper">
+            <button id="scrollToTopButton" class="scrollButton" >
+                <div class="scrollButtonAllow"><right></right><left></left></div>
+                <span style="display: None;">一番上までスクロール</span>
+            </button>
+            <button id="scrollToBottomButton" class="scrollButton">
+                <div class="scrollButtonAllow"><right></right><left></left></div>
+                <span style="display: None;">一番下までスクロール</span>
+            </button>
+        </div>
+    </aside>
+<!-- aside_to -->
+    </div>
+
+<!-- footer_from -->
+    <footer>
+        <a href="/sitemap/">サイトマップ</a>
+        <a href="/others/#setting">設定</a><br>
+        &copy; 2023-2026 ゆうきゆい
+    </footer>
+<!-- footer_to -->
+
+</body>
+</html>

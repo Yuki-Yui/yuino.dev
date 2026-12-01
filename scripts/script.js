@@ -3,6 +3,16 @@ const main = document.querySelector('body');
 const header = document.getElementsByTagName('header')[0];
 const header_p = document.getElementById('top').querySelector('p');
 const header_img = document.getElementById('icon');
+
+// 回転しない親要素を基準に、アイコン上のポインター位置を判定する。
+function updateIconRotationDirection(event) {
+    const bounds = header_img.getBoundingClientRect();
+    const direction = event.clientX < bounds.left + bounds.width / 2 ? 'rotation2' : 'rotation1';
+    header_img.style.setProperty('--icon-rotation-direction', direction);
+}
+header_img.addEventListener('pointerenter', updateIconRotationDirection);
+header_img.addEventListener('pointermove', updateIconRotationDirection);
+
 const aside = document.getElementsByTagName('aside')[0];
 const default_header_height = header.style.height;
 const default_header_html = header.innerHTML;
@@ -93,15 +103,15 @@ function Close_Hamburger(){
 
 
 // 上に戻るボタン
-window.addEventListener('scroll', ()=>{
-    const scroll_threshold = 50;
-    const scrollButtonWrapper = document.getElementById('scrollButtonWrapper');
-    if (document.body.scrollTop > scroll_threshold || document.documentElement.scrollTop > scroll_threshold) {
-        scrollButtonWrapper.style.display = 'block';
-    } else {
-        scrollButtonWrapper.style.display = 'none';
-    }
-});
+// window.addEventListener('scroll', ()=>{
+//     const scroll_threshold = 0;
+//     const scrollButtonWrapper = document.getElementById('scrollButtonWrapper');
+//     if (document.body.scrollTop > scroll_threshold || document.documentElement.scrollTop > scroll_threshold) {
+//         scrollButtonWrapper.style.display = 'block';
+//     } else {
+//         scrollButtonWrapper.style.display = 'none';
+//     }
+// });
 
 const scrollToTopButton = document.getElementById('scrollToTopButton');
 scrollToTopButton.addEventListener('click', ()=>{
@@ -109,7 +119,8 @@ scrollToTopButton.addEventListener('click', ()=>{
 });
 const scrollToBottomButton = document.getElementById('scrollToBottomButton');
 scrollToBottomButton.addEventListener('click', ()=>{
-    window.scrollTo({top:document.body.scrollHeight,left:0,behavior:'smooth'});
+    // window.scrollTo({top:document.body.scrollHeight,left:0,behavior:'smooth'});
+    window.scrollTo({top:document.body.scrollHeight,left:0});
 });
 
 
